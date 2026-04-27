@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npx create-expo-app@latest stillpoint --template blank-typescript)",
+      "Read(//c/Users/Ajayy/AppData/Local/Temp/claude/C--Users-Ajayy-OneDrive-Documents-WebCode-Claude-AntiScroll/f097ea60-2825-4286-a7b4-57386ef7de69/tasks/**)",
+      "Bash(npx expo *)",
+      "Bash(echo \"Install started as background PID $!\")",
+      "Bash(npx tsc *)",
+      "Bash(npm install *)"
+    ]
+  }
+}
