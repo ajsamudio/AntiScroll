@@ -200,7 +200,6 @@ success:       #7DAE9B  (muted sage green)
 ## File Structure
 
 ```
-stillpoint/
 ├── app/                   # Expo Router screens
 ├── components/
 │   ├── MoodPicker.tsx
@@ -228,8 +227,8 @@ stillpoint/
 
 ```bash
 # Install
-npx create-expo-app stillpoint --template blank-typescript
-cd stillpoint
+# Assuming you are in the project root
+npm install
 
 # Install core deps
 npx expo install expo-router react-native-reanimated zustand
